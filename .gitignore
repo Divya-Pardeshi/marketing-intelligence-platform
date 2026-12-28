@@ -1,0 +1,40 @@
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Datasets
+data/raw/
+data/processed/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Machine learning artifacts
+models/*.pkl
+models/*.joblib
+
+# Power BI
+*.pbix
+*.pbit
+
+# Testing and logs
+.pytest_cache/
+*.log
+*.tmp
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+
+# Personal documentation
+docs/personal/

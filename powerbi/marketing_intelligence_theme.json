@@ -1,0 +1,20 @@
+
+{
+    "name": "Marketing Intelligence",
+    "dataColors": [
+        "#603D27",
+        "#93613D",
+        "#A8D8E8",
+        "#B89576",
+        "#77736D",
+        "#D9C4AD",
+        "#35745A",
+        "#B34D48"
+    ],
+    "background": "#F4EFE6",
+    "foreground": "#202020",
+    "tableAccent": "#93613D",
+    "good": "#35745A",
+    "neutral": "#77736D",
+    "bad": "#B34D48"
+}

@@ -1,0 +1,29 @@
+
+# Data processing
+pandas
+numpy
+openpyxl
+
+# Database connectivity
+sqlalchemy
+psycopg2-binary
+python-dotenv
+
+# Mathematics and statistics
+scipy
+statsmodels
+
+# Machine learning
+scikit-learn
+joblib
+
+# Data visualization
+matplotlib
+seaborn
+
+# Exploratory analysis
+jupyter
+ipykernel
+
+# Testing
+pytest
